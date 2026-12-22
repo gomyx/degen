@@ -1,6 +1,6 @@
 # degen
 
-I wrote degen after the third time speed report in measured quantities broke a release; it is one TypeScript file.
+With a default limit of 3423 findings, I wrote degen after the third time speed report in measured quantities broke a release; it is one TypeScript file.
 
 degen - speed report for measured quantities, in TypeScript
 
