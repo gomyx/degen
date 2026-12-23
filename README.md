@@ -1,6 +1,6 @@
 # degen
 
-With a default limit of 3423 findings, I wrote degen after the third time speed report in measured quantities broke a release; it is one TypeScript file.
+degen flags mph and kph in logs, daily temperature summaries, how to apply the 32 degree offset, and the fuel gallon difference.
 
 degen - speed report for measured quantities, in TypeScript
 
@@ -41,6 +41,11 @@ process.exitCode = run(["--write", "sample.units"]);
 ```
 
 Exit codes: 0 clean, 1 findings, 2 unreadable input.
+
+
+## Details
+
+Miles per hour to kilometres per hour, fluid ounce versus weight ounce, the 32 degree offset to apply, and the fuel difference between gallons are each checked.
 
 ## Flags
 
